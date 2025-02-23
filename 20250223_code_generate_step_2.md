@@ -1,3 +1,4 @@
+## code
 ``` java
 package org.example;
 
@@ -98,7 +99,7 @@ public class GradlePackageAnalyzerPlugin implements Plugin<Project> {
 }
 ```
 
-이 구조는 다음과 같은 특징이 있습니다:
+## 이 구조는 다음과 같은 특징이 있습니다:
 
 1. GradleDependencyAnalyzer:
 - Gradle Project API를 사용하여 프로젝트의 의존성을 분석
@@ -119,12 +120,12 @@ public class GradlePackageAnalyzerPlugin implements Plugin<Project> {
 - Gradle 플러그인으로 구현
 - generatePackageDiagram 태스크 제공
 
-사용 방법:
+## 사용 방법:
 1. 플러그인을 프로젝트에 적용
 2. ./gradlew generatePackageDiagram 실행
 3. build 디렉토리에 package-diagram.mdj 파일 생성
 
-추가로 필요한 작업:
+## 추가로 필요한 작업:
 - StarUML 다이어그램 생성 로직 구현
 - 의존성 필터링 기능
 - 다이어그램 스타일 커스터마이징 옵션
