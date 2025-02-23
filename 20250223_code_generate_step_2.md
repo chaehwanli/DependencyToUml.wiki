@@ -101,23 +101,23 @@ public class GradlePackageAnalyzerPlugin implements Plugin<Project> {
 이 구조는 다음과 같은 특징이 있습니다:
 
 1. GradleDependencyAnalyzer:
-Gradle Project API를 사용하여 프로젝트의 의존성을 분석
-Configuration과 ResolvedDependency를 통해 실제 의존성 정보 추출
-재귀적으로 하위 의존성까지 분석 가능
+- Gradle Project API를 사용하여 프로젝트의 의존성을 분석
+- Configuration과 ResolvedDependency를 통해 실제 의존성 정보 추출
+- 재귀적으로 하위 의존성까지 분석 가능
 
 2. StarUMLGenerator:
-분석된 의존성 정보를 StarUML 형식(.mdj)으로 변환
-패키지 다이어그램 생성
+- 분석된 의존성 정보를 StarUML 형식(.mdj)으로 변환
+- 패키지 다이어그램 생성
 
 3. DependencyInfo:
-group (예: org.springframework)
-name (예: spring-core)
-version
-의존성 타입 정보 포함
+- group (예: org.springframework)
+- name (예: spring-core)
+- version
+- 의존성 타입 정보 포함
 
 4. GradlePackageAnalyzerPlugin:
-Gradle 플러그인으로 구현
-generatePackageDiagram 태스크 제공
+- Gradle 플러그인으로 구현
+- generatePackageDiagram 태스크 제공
 
 사용 방법:
 1. 플러그인을 프로젝트에 적용
