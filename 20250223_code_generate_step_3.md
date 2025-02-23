@@ -8,25 +8,27 @@ src/
 ├── main/
 │   └── kotlin/
 │       └── com/
-│           └── /
-│               ├── analyzer/
-│               │   ├── GradleDependencyAnalyzer.kt
-│               │   └── DefaultGradleDependencyAnalyzer.kt
-│               ├── generator/
-│               │   ├── StarUMLGenerator.kt
-│               │   └── DefaultStarUMLGenerator.kt
-│               ├── model/
-│               │   ├── DependencyInfo.kt
-│               │   └── DependencyType.kt
-│               └── plugin/
-│                   └── GradlePackageAnalyzerPlugin.kt
+│           └── meteroid/
+│               └── dep2uml/
+│                   ├── analyzer/
+│                   │   ├── GradleDependencyAnalyzer.kt
+│                   │   └── DefaultGradleDependencyAnalyzer.kt
+│                   ├── generator/
+│                   │   ├── StarUMLGenerator.kt
+│                   │   └── DefaultStarUMLGenerator.kt
+│                   ├── model/
+│                   │   ├── DependencyInfo.kt
+│                   │   └── DependencyType.kt
+│                   └── plugin/
+│                       └── GradlePackageAnalyzerPlugin.kt
 └── test/
     └── kotlin/
-        └── org/
-            └── example/
-                ├── analyzer/
-                │   └── DefaultGradleDependencyAnalyzerTest.kt
-                └── generator/
-                    └── DefaultStarUMLGeneratorTest.kt
+        └── com/
+            └── meteroid/
+                └── dep2uml/
+                    ├── analyzer/
+                    │   └── DefaultGradleDependencyAnalyzerTest.kt
+                    └── generator/
+                        └── DefaultStarUMLGeneratorTest.kt
 ```
 
