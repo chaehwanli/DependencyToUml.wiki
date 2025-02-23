@@ -7,8 +7,8 @@ test code도 같이 작성해줘. TDD 방식으로 개발할거야
 src/
 ├── main/
 │   └── kotlin/
-│       └── org/
-│           └── example/
+│       └── com/
+│           └── /
 │               ├── analyzer/
 │               │   ├── GradleDependencyAnalyzer.kt
 │               │   └── DefaultGradleDependencyAnalyzer.kt
