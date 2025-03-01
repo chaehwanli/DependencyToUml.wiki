@@ -80,7 +80,7 @@ private fun analyzeDependency(
 }
 ```
 
-### 호출 부부 수정
+### 호출 부분 수정
 ``` kotlin
 override fun analyzeProject(project: Project): List<DependencyInfo> {
     return project.configurations
