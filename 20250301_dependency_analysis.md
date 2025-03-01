@@ -1,4 +1,24 @@
 
 - DefaultGradleDependencyAnalyzer 테스트 완성
+  - 목표: DefaultGradleDependencyAnalyzer의 모든 기능을 테스트하여 의존성 분석이 올바르게 수행되는지 확인합니다.
+  - 접근 방법:
+    - Mocking: Gradle API의 Project, Configuration, ResolvedConfiguration, ResolvedDependency 등을 MockK를 사용하여 모의 객체를 생성합니다.
+    - 테스트 케이스 작성: 다양한 시나리오에 대한 테스트 케이스를 작성합니다.
+      - 기본 의존성 분석
+      - 전이 의존성 분석 (하위 의존성)
+      - 순환 참조가 있는 경우
+      - 다양한 의존성 타입 (API, Implementation 등)
+    - Assertions: 각 테스트에서 예상 결과와 실제 결과를 비교하여 올바른 동작을 검증합니다.
 - 의존성 순환 참조 처리
+  - 목표: 의존성 분석 중 순환 참조가 발생할 경우 이를 감지하고 처리합니다.
+  - 접근 방법:
+    - Set 사용: 이미 처리한 의존성을 추적하기 위해 MutableSet을 사용합니다. 각 의존성을 처리할 때마다 이 Set에 추가합니다.
+    - 조건문 추가: 의존성을 분석할 때, 이미 Set에 존재하는 경우 해당 의존성을 건너뛰도록 조건문을 추가합니다.
+    - 테스트 케이스 추가: 순환 참조가 있는 의존성 구조에 대한 테스트 케이스를 작성하여 올바르게 처리되는지 검증합니다.
 - 의존성 타입 구분 (api, implementation 등)
+  - 목표: 의존성의 타입을 구분하여 분석 결과에 반영합니다.
+  - 접근 방법:
+    - Gradle API 활용: Gradle의 Configuration 객체에서 의존성 타입을 확인할 수 있는 메서드를 사용합니다. 예를 들어, isCanBeResolved를 통해 API와 Implementation을 구분할 수 있습니다.
+    - DependencyInfo 클래스 수정: DependencyInfo 클래스에 의존성 타입을 나타내는 필드를 추가합니다.
+    - 의존성 분석 로직 수정: 의존성을 분석할 때, 각 의존성의 타입을 확인하고 DependencyInfo 객체에 적절한 타입을 설정합니다.
+    - 테스트 케이스 작성: 다양한 의존성 타입에 대한 테스트 케이스를 작성하여 올바르게 구분되는지 검증합니다.
