@@ -79,3 +79,17 @@ private fun analyzeDependency(
     ) + dependency.children.flatMap { analyzeDependency(it, processed, configurationName) }
 }
 ```
+
+### 호출 부부 수정
+``` kotlin
+override fun analyzeProject(project: Project): List<DependencyInfo> {
+    return project.configurations
+        .filter { it.isCanBeResolved }
+        .flatMap { configuration ->
+            configuration.resolvedConfiguration
+                .firstLevelModuleDependencies
+                .flatMap { analyzeDependency(it, mutableSetOf(), configuration.name) } // configuration.name 전달
+        }
+}
+
+```
