@@ -1,5 +1,6 @@
 Welcome to the DependencyToUml wiki!
 
+## Initialization
 - [Init_Project](20250223_init_project)
 - [code generate step 1](20250223_code_generate)
 - [code generate step 2](20250223_code_generate_step_2)
@@ -7,3 +8,8 @@ Welcome to the DependencyToUml wiki!
 - [code generate step 4](20250223_code_generate_step_4)
 - [plan for this project](20250301_plan_for_this_project)
 - [policy for this project](20250301_policy_for_this_project)
+
+## Development actions
+- [dependency analysis](20250301_dependency_analysis)
+- [create a diagram](20250301_create_a_diagram)
+- [plugin development](20250301_plugin_development)
