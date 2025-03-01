@@ -13,3 +13,5 @@ Welcome to the DependencyToUml wiki!
 - [dependency analysis](20250301_dependency_analysis)
 - [create a diagram](20250301_create_a_diagram)
 - [plugin development](20250301_plugin_development)
+------
+- [ResolvedDependency 설명](20250301_explain_ResolvedDependency)
