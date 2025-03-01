@@ -11,7 +11,8 @@ Welcome to the DependencyToUml wiki!
 
 ## Development actions
 - [dependency analysis](20250301_dependency_analysis)
-- [create a diagram](20250301_create_a_diagram)
+~~- [create a diagram](20250301_create_a_diagram)~~
+- [Convert to PlantUML](20250301_convert_to_plantuml)
 - [plugin development](20250301_plugin_development)
 
 ## Knowledge
