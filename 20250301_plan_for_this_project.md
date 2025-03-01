@@ -21,7 +21,7 @@ Gradle 의존성을 분석하여 StarUML 다이어그램을 생성하는 프로�
 
 ~~- [ ] 레이아웃 최적화~~
 
-## 2단계: PlantUML 변환 구현
+## 🏃‍♂️ 2단계: PlantUML 변환 구현
 - [ ] PlantUML 라이브러리 선택
 - [ ] PlantUMLGenerator 인터페이스 정의
 - [ ] DefaultPlantUMLGenerator 구현
