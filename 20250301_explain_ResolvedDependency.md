@@ -113,5 +113,144 @@ fun printAllDependencies(project: Project) {
 ✔ 이를 활용하면 **Gradle 빌드 시스템에서 보다 정교한 의존성 분석 기능을 개발**할 수 있습니다.  
 
 
+`ResolvedDependency`는 Gradle이 의존성을 해결한 후 제공하는 객체로, 프로젝트에서 의존성 관련 정보를 분석하는 데 유용합니다.  
+이제 `ResolvedDependency`의 주요 **메서드(methods)**에 대해 자세히 설명하겠습니다.  
 
+---
+
+## **📌 ResolvedDependency 주요 메서드**
+### 1️⃣ **의존성의 기본 정보 조회**
+| 메서드 | 반환 타입 | 설명 |
+|--------|----------|------|
+| `getModuleGroup()` | `String` | 의존성의 그룹 ID |
+| `getModuleName()` | `String` | 의존성의 이름 |
+| `getModuleVersion()` | `String` | 의존성의 버전 |
+
+🔹 **예제 코드**
+```kotlin
+println("Group: ${resolvedDependency.moduleGroup}")
+println("Name: ${resolvedDependency.moduleName}")
+println("Version: ${resolvedDependency.moduleVersion}")
+```
+✅ **출력 예시**
+```
+Group: org.springframework
+Name: spring-core
+Version: 5.3.0
+```
+---
+
+### 2️⃣ **의존성의 전이(Transitive) 관계 조회**
+| 메서드 | 반환 타입 | 설명 |
+|--------|----------|------|
+| `getChildren()` | `Set<ResolvedDependency>` | 현재 의존성이 포함하는 하위 의존성 목록 |
+
+📌 **이 메서드는 특정 의존성이 직접적으로 의존하는 하위 의존성(Transitive Dependencies)을 반환합니다.**  
+즉, `children`을 호출하면 해당 의존성에 의해 추가된 다른 라이브러리 목록을 확인할 수 있습니다.
+
+🔹 **예제 코드**
+```kotlin
+resolvedDependency.children.forEach { child ->
+    println("Transitive Dependency: ${child.moduleGroup}:${child.moduleName}:${child.moduleVersion}")
+}
+```
+✅ **출력 예시**
+```
+Transitive Dependency: org.springframework:spring-context:5.3.0
+Transitive Dependency: org.springframework:spring-aop:5.3.0
+```
+---
+
+### 3️⃣ **의존성 계층 트리 탐색**
+| 메서드 | 반환 타입 | 설명 |
+|--------|----------|------|
+| `getParents()` | `Set<ResolvedDependency>` | 현재 의존성을 포함하는 상위 의존성 목록 |
+
+📌 **이 메서드는 특정 의존성이 포함된 상위 의존성을 확인하는 데 사용됩니다.**  
+즉, `parents`를 호출하면 해당 의존성이 어떤 라이브러리에 의해 추가되었는지 확인할 수 있습니다.
+
+🔹 **예제 코드**
+```kotlin
+resolvedDependency.parents.forEach { parent ->
+    println("Parent Dependency: ${parent.moduleGroup}:${parent.moduleName}:${parent.moduleVersion}")
+}
+```
+✅ **출력 예시**
+```
+Parent Dependency: org.springframework:spring-boot-starter-web:2.5.2
+```
+➡ **의존성 트리를 탐색할 때 사용하면 유용합니다.**
+
+---
+
+### 4️⃣ **라이브러리의 모든 종속 의존성 조회**
+| 메서드 | 반환 타입 | 설명 |
+|--------|----------|------|
+| `getAllModuleArtifacts()` | `Set<ResolvedArtifact>` | 현재 의존성에서 가져온 모든 아티팩트(파일 목록) |
+| `getModuleArtifacts()` | `Set<ResolvedArtifact>` | 특정 의존성의 아티팩트 목록 |
+
+📌 **이 메서드는 특정 의존성이 가져온 JAR 파일이나 기타 아티팩트 파일을 가져오는 데 사용됩니다.**
+
+🔹 **예제 코드**
+```kotlin
+resolvedDependency.moduleArtifacts.forEach { artifact ->
+    println("Artifact File: ${artifact.file}")
+}
+```
+✅ **출력 예시**
+```
+Artifact File: /path/to/.gradle/caches/modules-2/files-2.1/org.springframework/spring-core/5.3.0/abc123456789.jar
+```
+➡ **어떤 파일이 다운로드되었는지 확인할 때 유용합니다.**
+
+---
+
+### 5️⃣ **의존성에 대한 상세 정보 조회**
+| 메서드 | 반환 타입 | 설명 |
+|--------|----------|------|
+| `getConfiguration()` | `String` | 현재 의존성이 속한 Gradle 구성(configuration) |
+| `getModule()` | `ModuleVersionIdentifier` | 현재 의존성의 식별자(그룹, 이름, 버전 포함) |
+
+📌 **의존성이 어떤 Gradle 구성(`implementation`, `api` 등)에 속해 있는지 확인할 수 있습니다.**
+
+🔹 **예제 코드**
+```kotlin
+println("Configuration: ${resolvedDependency.configuration}")
+println("Module Identifier: ${resolvedDependency.module}")
+```
+✅ **출력 예시**
+```
+Configuration: implementation
+Module Identifier: org.springframework:spring-core:5.3.0
+```
+➡ **특정 라이브러리가 `implementation`인지, `api`인지 등을 확인할 때 유용합니다.**
+
+---
+
+## **📌 실전 예제: 의존성 트리 출력**
+📌 **Gradle 프로젝트에서 모든 의존성을 출력하는 예제**
+```kotlin
+fun printDependencyTree(dependency: ResolvedDependency, depth: Int = 0) {
+    println("${"  ".repeat(depth)}└── ${dependency.moduleGroup}:${dependency.moduleName}:${dependency.moduleVersion}")
+    dependency.children.forEach { child -> printDependencyTree(child, depth + 1) }
+}
+```
+✅ **출력 예시**
+```
+└── org.springframework:spring-core:5.3.0
+    └── org.springframework:spring-context:5.3.0
+        ├── org.springframework:spring-aop:5.3.0
+        ├── org.springframework:spring-beans:5.3.0
+        └── org.springframework:spring-expression:5.3.0
+```
+
+---
+
+## **🚀 정리**
+✔ `ResolvedDependency`는 **Gradle이 해결한(Resolved) 의존성 정보를 제공하는 객체**  
+✔ **메서드를 활용하여 의존성 트리를 탐색하고, 전이 의존성을 확인** 가능  
+✔ **특정 라이브러리의 다운로드된 파일과 구성을 파악할 수 있음**  
+✔ **순환 참조 탐색, 전이 의존성 검사, 라이브러리 파일 경로 확인 등에 활용 가능**  
+
+**필요하면 추가적으로 더 설명해줄 수도 있어!** 🚀
 
