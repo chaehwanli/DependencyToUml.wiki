@@ -1,7 +1,7 @@
 
 Gradle 의존성을 분석하여 StarUML 다이어그램을 생성하는 프로젝트의 개발 계획
 
-## 1단계: 기본 구조 설정 및 의존성 분석 (현재 진행 중)
+## 1단계: 기본 구조 설정 및 의존성 분석 
 - [x] 프로젝트 기본 구조 설정
 - [x] GradleDependencyAnalyzer 인터페이스 및 테스트 작성
 - [x] DefaultGradleDependencyAnalyzer 구현
