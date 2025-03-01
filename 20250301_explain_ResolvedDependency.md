@@ -111,3 +111,7 @@ fun printAllDependencies(project: Project) {
 ✔ `ResolvedDependency`는 **Gradle이 해결한(Resolved) 의존성 정보를 표현하는 객체**입니다.  
 ✔ 프로젝트에서 **의존성 트리 탐색, 전이 의존성 확인, 순환 참조 감지** 등을 수행할 때 사용됩니다.  
 ✔ 이를 활용하면 **Gradle 빌드 시스템에서 보다 정교한 의존성 분석 기능을 개발**할 수 있습니다.  
+
+
+
+
