@@ -18,6 +18,7 @@ Welcome to the DependencyToUml wiki!
 - [ResolvedDependency 설명](20250301_explain_ResolvedDependency)
 - [Configuration 설명](20250301_explain_Configuration)
 - [Configuration types](20250301_configuration_types)
+- [StarUML - MDJ](20250301_starUML_MDJ)
 - [PlantUML vs StarUML](https://chaehwanli.wordpress.com/2025/03/01/plantuml-vs-staruml-%ec%b0%a8%ec%9d%b4%ec%a0%90-%eb%b9%84%ea%b5%90/)
 
 ## TDD
