@@ -15,3 +15,4 @@ Welcome to the DependencyToUml wiki!
 - [plugin development](20250301_plugin_development)
 ------
 - [ResolvedDependency 설명](20250301_explain_ResolvedDependency)
+- [Configuration 설명](20250301_explain_Configuration)
