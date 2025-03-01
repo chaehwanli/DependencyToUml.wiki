@@ -17,6 +17,7 @@ Welcome to the DependencyToUml wiki!
 - [plugin development](20250301_plugin_development)
 
 ## Knowledge
+- [dependency 설명](20250301_explain_dependency)
 - [ResolvedDependency 설명](20250301_explain_ResolvedDependency)
 - [Configuration 설명](20250301_explain_Configuration)
 - [Configuration types](20250301_configuration_types)
