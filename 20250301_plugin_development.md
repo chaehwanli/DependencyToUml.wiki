@@ -38,3 +38,14 @@ open class DependencyDiagramExtension {
     var filterDependencies: List<String> = emptyList() // 필터링할 의존성 리스트
 }
 ```
+
+## 3. 출력 파일 경로
+  - 목표: 사용자가 다이어그램을 생성할 때 출력 파일 경로를 설정할 수 있도록 합니다.
+  - 접근 방법:
+    - Extension에서 경로 설정: DependencyDiagramExtension 클래스의 outputPath 프로퍼티를 사용하여 출력 파일 경로를 설정합니다.
+    - 태스크에서 경로 사용: GenerateDependencyDiagramTask에서 outputPath를 읽어 다이어그램을 생성할 때 사용합니다.
+
+```kotlin
+val outputPath = project.extensions.getByType(DependencyDiagramExtension::class.java).outputPath
+generator.generateDiagram(dependencies, outputPath)
+```
