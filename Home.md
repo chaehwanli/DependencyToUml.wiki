@@ -24,7 +24,7 @@ Welcome to the DependencyToUml wiki!
 - [StarUML - MDJ](20250301_starUML_MDJ)
 - [PlantUML vs StarUML](https://chaehwanli.wordpress.com/2025/03/01/plantuml-vs-staruml-%ec%b0%a8%ec%9d%b4%ec%a0%90-%eb%b9%84%ea%b5%90/)
 - [how to add apache 2 license](https://chaehwanli.wordpress.com/2025/03/02/android-studio%ec%97%90%ec%84%9c-copyright-profile%ec%9d%84-%ec%b6%94%ea%b0%80%ed%95%98%eb%8a%94-%eb%b0%a9%eb%b2%95/)
-- [commit to add license]()
+- [commit to add license](https://github.com/chaehwanli/DependencyToUml/commit/446c382cbcc384a7555103d1324610de5179175c)
 
 ## TDD
 - [DependencyType 결정 로직 추가](20250301_DependencyType_decision_logic)
