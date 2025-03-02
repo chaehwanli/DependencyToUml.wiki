@@ -130,6 +130,47 @@ class DependencyGraphGeneratorTest {
     }
 
 ```
+---
+## **📌 추가적으로 수정된 코드 **
+
+dependency_to_uml/src/main/kotlin/com/meteroid/dep2uml/model/DependencyInfo.kt
+```kotlin
+data class DependencyInfo(
+    val group: String,
+    val name: String,
+    val version: String,
+    val type: DependencyType,
+    val dependencies: List<String> = emptyList() // 의존관계를 표시하기 위해 추가
+)
+```
+dependency_to_uml/src/main/kotlin/com/meteroid/dep2uml/analyzer/DefaultGradleDependencyAnalyzer.kt
+```kotlin
+    private fun analyzeDependency(
+        dependency: ResolvedDependency,
+        processed: MutableSet<String> = mutableSetOf(),
+        configurationName: String
+    ): List<DependencyInfo> {
+        val key = "${dependency.moduleGroup}:${dependency.moduleName}"
+        if (key in processed) {
+            return emptyList()
+        }
+
+        processed.add(key)
+        val typeOfConfigurationName = DependencyConfiguration.fromConfigurationName(configurationName)
+
+        val childDependencies = dependency.children.map { "${it.moduleGroup}.${it.moduleName}" } // 의존 관계 추가
+
+        return listOf(
+            DependencyInfo(
+                group = dependency.moduleGroup,
+                name = dependency.moduleName,
+                version = dependency.moduleVersion,
+                type = typeOfConfigurationName,
+                dependencies = childDependencies // 의존 관계 추가
+            )
+        ) + dependency.children.flatMap { analyzeDependency(it, processed, configurationName) }
+    }
+```
 
 ---
 
