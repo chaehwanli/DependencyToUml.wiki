@@ -34,13 +34,13 @@ fun main() {
 ```kotlin
 import java.io.File
 
-fun readTextFile(filePath: String): String {
-    return File(filePath).readText()
+private fun String.readTextFile(): String {
+    return File(this).readText()
 }
 
 fun main() {
     val filePath = "sample.txt" // 파일 경로를 입력하세요
-    val content = readTextFile(filePath)
+    val content = filePath.readTextFile()
     println(content)
 }
 ```
