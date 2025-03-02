@@ -30,3 +30,4 @@ Welcome to the DependencyToUml wiki!
 - [emptyList 반환 예제](https://chaehwanli.wordpress.com/2025/03/02/example-emptylist/)
 - [generate correct PlantUML string with package and dependencies](20250302_generate_correct_PlantUML_string_with_package_and_dependencies)
 - [verify with PlantUML Online](20250302_verity_with_PlantUML_Online)
+- [generate dependency diagram](20250302_generate_dependency_diagram)
