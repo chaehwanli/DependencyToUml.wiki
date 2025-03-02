@@ -23,7 +23,7 @@ Welcome to the DependencyToUml wiki!
 - [Configuration types](20250301_configuration_types)
 - [StarUML - MDJ](20250301_starUML_MDJ)
 - [PlantUML vs StarUML](https://chaehwanli.wordpress.com/2025/03/01/plantuml-vs-staruml-%ec%b0%a8%ec%9d%b4%ec%a0%90-%eb%b9%84%ea%b5%90/)
-- [File class](20250302_file_class)
 
 ## TDD
 - [DependencyType 결정 로직 추가](20250301_DependencyType_decision_logic)
+- [File class](20250302_file_class)
