@@ -27,7 +27,7 @@ Gradle 의존성을 분석하여 StarUML 다이어그램을 생성하는 프로�
 - [x] DefaultPlantUMLGenerator 구현
 - [x] 의존성 관계 표현
 - [x] 테스트 및 검증
-## 🏃‍♂️ 3단계: [Gradle 플러그인 개발]()
+## 🏃‍♂️ 3단계: [Gradle 플러그인 개발](https://github.com/chaehwanli/DependencyToUml/wiki/20250301_plugin_development)
 - [ ] Gradle 태스크 구현
 - [ ] 플러그인 설정 옵션 추가
 - [ ] 출력 파일 경로
