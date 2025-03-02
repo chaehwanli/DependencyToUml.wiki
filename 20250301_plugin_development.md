@@ -49,3 +49,22 @@ open class DependencyDiagramExtension {
 val outputPath = project.extensions.getByType(DependencyDiagramExtension::class.java).outputPath
 generator.generateDiagram(dependencies, outputPath)
 ```
+
+## 4. 다이어그램 스타일 설정
+  - 목표: 사용자가 다이어그램의 스타일을 설정할 수 있도록 합니다.
+  - 접근 방법:
+    - Extension에서 스타일 설정: DependencyDiagramExtension 클래스의 diagramStyle 프로퍼티를 사용하여 다이어그램 스타일을 설정합니다.
+    - 스타일 적용 로직: DefaultPlantUMLGenerator에서 스타일에 따라 다이어그램을 생성하는 로직을 추가합니다. 예를 들어, 스타일에 따라 클래스의 색상이나 모양을 변경할 수 있습니다.
+
+```kotlin
+private fun buildPlantUMLContent(dependencies: List<DependencyInfo>, style: String): String {
+    val sb = StringBuilder()
+    sb.append("@startuml\n")
+    if (style == "detailed") {
+        sb.append("skinparam classAttributeIconSize 0\n") // 예시 스타일 설정
+    }
+    // 나머지 다이어그램 생성 로직
+    sb.append("@enduml")
+    return sb.toString()
+}
+```
