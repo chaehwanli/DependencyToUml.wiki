@@ -82,3 +82,6 @@ val filteredDependencies = dependencies.filter { dep ->
 }
 generator.generateDiagram(filteredDependencies, outputPath)
 ```
+
+## 요약
+이러한 접근 방법을 통해 Gradle 플러그인을 개발할 수 있으며, 사용자가 다이어그램 생성 시 다양한 설정을 할 수 있도록 옵션을 추가할 수 있습니다. 각 단계에서 발생할 수 있는 문제를 사전에 예방하고, 최종 결과물의 품질을 높일 수 있습니다.
