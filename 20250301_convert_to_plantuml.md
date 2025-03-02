@@ -7,7 +7,8 @@ GradleDependencyAnalyzer의 정보를 기반으로 PlantUML 형식으로 변환�
 
 ``` gradle
    dependencies {
-       implementation("net.sourceforge.plantuml:plantuml:1.2023.1") // 최신 버전 확인
+         // plantUML : latest 1.2023.7 https://sourceforge.net/projects/plantuml/files/
+         implementation("net.sourceforge.plantuml:plantuml:1.2023.7")
    }
 ```
 
