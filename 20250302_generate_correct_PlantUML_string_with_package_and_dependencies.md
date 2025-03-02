@@ -179,8 +179,9 @@ dependency_to_uml/src/main/kotlin/com/meteroid/dep2uml/analyzer/DefaultGradleDep
    - Gradle `Project`에서 의존성을 가져와 **PlantUML 문자열을 생성**합니다.
    - `dependencies: List<DependencyInfo>`를 사용하여 **최상위 의존성부터 순회**합니다.
    - **재귀적으로 의존성 관계와 패키지 정보를 추가**합니다.
-
-2. **MockK를 이용한 테스트**
+2. **`DependencyInfo`**
+   - 의존 관계를 표시하기 위해서 `DependencyInfo`에 `dependencies` attribute 추가
+3. **MockK를 이용한 테스트**
    - `mockk<Project>()`, `mockk<Configuration>()` 등으로 Gradle의 API 객체를 모킹하여 테스트 환경을 구성합니다.
    - `every { ... } returns ...`을 사용하여 Gradle API의 예상 동작을 설정합니다.
    - `assertEquals(expected, result)`를 사용해 **실제 생성된 PlantUML 문자열과 예상 문자열이 일치하는지 검증**합니다.
