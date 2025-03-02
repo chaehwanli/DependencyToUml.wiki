@@ -21,12 +21,12 @@ Gradle 의존성을 분석하여 StarUML 다이어그램을 생성하는 프로�
 
 ~~- [ ] 레이아웃 최적화~~
 
-## 🏃‍♂️ 2단계: PlantUML 변환 구현
-- [ ] PlantUML 라이브러리 선택
-- [ ] PlantUMLGenerator 인터페이스 정의
-- [ ] DefaultPlantUMLGenerator 구현
-- [ ] 의존성 관계 표현
-- [ ] 테스트 및 검증
+## 2단계: PlantUML 변환 구현
+- [x] PlantUML 라이브러리 선택
+- [x] PlantUMLGenerator 인터페이스 정의
+- [x] DefaultPlantUMLGenerator 구현
+- [x] 의존성 관계 표현
+- [x] 테스트 및 검증
 ## 3단계: Gradle 플러그인 개발
 - [ ] Gradle 태스크 구현
 - [ ] 플러그인 설정 옵션 추가
