@@ -24,3 +24,17 @@ class GenerateDependencyDiagramTask : DefaultTask() {
     }
 }
 ```
+
+## 2. 플러그인 설정 옵션 추가
+  - 목표: 사용자가 플러그인을 통해 다이어그램 생성 시 다양한 설정을 할 수 있도록 옵션을 추가합니다.
+  - 접근 방법:
+    - Extension 클래스 생성: 플러그인 설정을 위한 DependencyDiagramExtension 클래스를 생성합니다. 이 클래스에서 출력 파일 경로, 다이어그램 스타일, 의존성 필터링 옵션 등을 정의합니다.
+    - 프로퍼티 정의: 각 설정 옵션에 대한 프로퍼티를 정의하고, 기본값을 설정합니다.
+
+```kotlin
+open class DependencyDiagramExtension {
+    var outputPath: String = "build/dependency-diagram.puml"
+    var diagramStyle: String = "default" // 예: "default", "detailed"
+    var filterDependencies: List<String> = emptyList() // 필터링할 의존성 리스트
+}
+```
