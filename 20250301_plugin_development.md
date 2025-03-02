@@ -85,8 +85,7 @@ generator.generateDiagram(filteredDependencies, outputPath)
 
 ## 6. 플러그인에 태스크 등록하는 방법
 Gradle 플러그인에서 태스크를 등록하는 방법은 다음과 같습니다:
-  - 플러그인 클래스 작성
-  플러그인 클래스를 작성하고, Plugin<Project> 인터페이스를 구현합니다. 이 클래스에서 태스크를 등록합니다.
+  - 플러그인 클래스 작성: 플러그인 클래스를 작성하고, Plugin<Project> 인터페이스를 구현합니다. 이 클래스에서 태스크를 등록합니다.
 ```kotlin
 import org.gradle.api.Plugin
 import org.gradle.api.Project
@@ -103,8 +102,7 @@ class DependencyDiagramPlugin : Plugin<Project> {
     }
 }
 ```
-  - 태스크 클래스 작성
-  태스크 클래스를 작성하여 DefaultTask를 상속받습니다. 이 클래스에서 @TaskAction 어노테이션을 사용하여 태스크가 실행될 때 수행할 작업을 정의합니다.
+  - 태스크 클래스 작성: 태스크 클래스를 작성하여 DefaultTask를 상속받습니다. 이 클래스에서 @TaskAction 어노테이션을 사용하여 태스크가 실행될 때 수행할 작업을 정의합니다.
 ```
 import org.gradle.api.DefaultTask
 import org.gradle.api.tasks.TaskAction
@@ -119,18 +117,22 @@ open class GenerateDependencyDiagramTask : DefaultTask() {
 
 ## 7. 다른 프로젝트에서 플러그인 사용하는 방법
 다른 프로젝트에서 Gradle 플러그인을 사용하는 방법은 다음과 같습니다:
-  - 플러그인 적용
-  다른 프로젝트의 build.gradle.kts 파일에서 플러그인을 적용합니다. 플러그인 ID를 사용하여 적용할 수 있습니다.
+  - 플러그인 적용: 다른 프로젝트의 build.gradle.kts 파일에서 플러그인을 적용합니다. 플러그인 ID를 사용하여 적용할 수 있습니다.
 
-``` gradle
+```gradle
 plugins {
     id("com.meteroid.dep2uml") // 플러그인 ID
 }
 ```
 
-  - 플러그인 설정
-  플러그인에서 제공하는 설정 옵션을 사용하여 필요한 설정을 추가합니다. 예를 들어, 출력 파일 경로와 다이어그램 스타일을 설정할 수 있습니다.
-
+  - 플러그인 설정: 플러그인에서 제공하는 설정 옵션을 사용하여 필요한 설정을 추가합니다. 예를 들어, 출력 파일 경로와 다이어그램 스타일을 설정할 수 있습니다.
+```gradle
+dependencyDiagram {
+    outputPath = "${buildDir}/dependency-diagram.puml"
+    diagramStyle = "default" // 또는 "detailed"
+    filterDependencies = listOf("com.example:libA") // 필터링할 의존성 리스트
+}
+```
 
 
 ## 요약
