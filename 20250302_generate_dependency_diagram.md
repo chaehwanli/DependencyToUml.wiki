@@ -14,7 +14,7 @@ dependencies {
 ```
 
 ## 2. 테스트 코드 작성
-아래는 [GenerateDependencyDiagramTask]()에 대한 테스트 코드입니다.
+아래는 [GenerateDependencyDiagramTask](https://github.com/chaehwanli/DependencyToUml/wiki/20250301_plugin_development)에 대한 테스트 코드입니다.
 ```
 package com.meteroid.dep2uml
 
