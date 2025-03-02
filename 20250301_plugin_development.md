@@ -68,3 +68,17 @@ private fun buildPlantUMLContent(dependencies: List<DependencyInfo>, style: Stri
     return sb.toString()
 }
 ```
+
+## 5. 의존성 필터링 옵션
+  - 목표: 사용자가 특정 의존성을 필터링하여 다이어그램에 포함할 수 있도록 합니다.
+  - 접근 방법:
+    - Extension에서 필터링 설정: DependencyDiagramExtension 클래스의 filterDependencies 프로퍼티를 사용하여 필터링할 의존성 리스트를 설정합니다.
+    - 필터링 로직 추가: GenerateDependencyDiagramTask에서 의존성을 분석할 때, 필터링 옵션에 따라 포함할 의존성을 결정합니다.
+
+```kotlin
+val filterDependencies = project.extensions.getByType(DependencyDiagramExtension::class.java).filterDependencies
+val filteredDependencies = dependencies.filter { dep -> 
+    filterDependencies.isEmpty() || dep.name in filterDependencies
+}
+generator.generateDiagram(filteredDependencies, outputPath)
+```
