@@ -35,3 +35,5 @@ https://gradle.com/s/rblaox4po4inu
 
 Configuration cache entry stored.
 ```
+
+https://scans.gradle.com/s/rblaox4po4inu
