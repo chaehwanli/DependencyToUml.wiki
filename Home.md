@@ -15,6 +15,7 @@ Welcome to the DependencyToUml wiki!
 ~~- [create a diagram](20250301_create_a_diagram)~~
 - [Convert to PlantUML](20250301_convert_to_plantuml)
 - [plugin development](20250301_plugin_development)
+- [plugin distribution](20250303_plugin_distribution)
 
 ## Knowledge
 - [dependency 설명](20250301_explain_dependency)
