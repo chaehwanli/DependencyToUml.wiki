@@ -37,3 +37,4 @@ Welcome to the DependencyToUml wiki!
 - [generate dependency diagram](20250302_generate_dependency_diagram)
 - [gradle testkit](20250303_gradle_testkit)
 - [unittest for gradle plugin with testkit](20250303_unittest_for_gradle_plugin_with_testkit)
+- [deprecated buildDir](20250303_deprecated_buildDir)
