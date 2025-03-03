@@ -139,3 +139,5 @@ project.buildDir = File("${project.rootDir}/build")
   - 요약
     - 필요한 디렉토리를 생성하는 코드를 추가하여 FileNotFoundException을 방지합니다.
     - Gradle 캐시를 정리하고, 경로 및 권한을 확인하여 문제를 해결합니다.
+
+---
