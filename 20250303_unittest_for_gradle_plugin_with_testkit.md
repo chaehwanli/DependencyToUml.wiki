@@ -1,4 +1,4 @@
-dependency_to_uml/src/test/kotlin/com/meteroid/dep2uml/plugin/[DependencyToUMLPluginTest.kt](https://github.com/chaehwanli/DependencyToUml/blob/main/dependency_to_uml/src/test/kotlin/com/meteroid/dep2uml/plugin/DependencyToUMLPluginTest.kt)
+## dependency_to_uml/src/test/kotlin/com/meteroid/dep2uml/plugin/[DependencyToUMLPluginTest.kt](https://github.com/chaehwanli/DependencyToUml/blob/main/dependency_to_uml/src/test/kotlin/com/meteroid/dep2uml/plugin/DependencyToUMLPluginTest.kt)
 ```kotlin
 package com.meteroid.dep2uml.plugin
 
@@ -24,7 +24,7 @@ class DependencyToUMLPluginTest {
 }
 ```
 
-dependency_to_uml/src/test/kotlin/com/meteroid/dep2uml/plugin/[GenerateDependencyToUMLTaskTest.kt](https://github.com/chaehwanli/DependencyToUml/blob/main/dependency_to_uml/src/test/kotlin/com/meteroid/dep2uml/plugin/GenerateDependencyToUMLTaskTest.kt)
+## dependency_to_uml/src/test/kotlin/com/meteroid/dep2uml/plugin/[GenerateDependencyToUMLTaskTest.kt](https://github.com/chaehwanli/DependencyToUml/blob/main/dependency_to_uml/src/test/kotlin/com/meteroid/dep2uml/plugin/GenerateDependencyToUMLTaskTest.kt)
 ```kotlin
 package com.meteroid.dep2uml.plugin
 
@@ -52,3 +52,34 @@ class GenerateDependencyToUMLTaskTest {
     }
 }
 ```
+
+## Test Fail #1
+- org.gradle.internal.instantiation.ClassGenerationException: Class GenerateDependencyToUMLTask is final.
+  - 설명 : Gradle이 GenerateDependencyToUMLTask 클래스를 인스턴스화하려고 할 때 발생하는 문제입니다. 이 오류의 원인은 다음과 같습니다:
+  - Test fail
+```kotlin
+    @Test
+    fun `should the plugin is applied properly`() {
+         ...
+        val task = project.tasks.create(
+            "GenerateDependencyToUMLTask",
+            GenerateDependencyToUMLTask::class.java
+        )
+         ...
+    }
+```
+  - 원인
+    - final 클래스: GenerateDependencyToUMLTask 클래스가 final로 선언되어 있으면, Gradle은 이 클래스를 상속하여 인스턴스를 생성할 수 없습니다. Gradle은 태스크를 동적으로 생성하기 위해 클래스의 인스턴스를 생성하는데, final 클래스는 상속이 불가능하므로 문제가 발생합니다.
+  - 해결 방법
+    - GenerateDependencyToUMLTask 클래스를 final로 선언하지 않도록 수정해야 합니다. 기본적으로 Kotlin에서는 클래스가 final로 선언되지 않지만, 만약 open 키워드가 없으면 기본적으로 final로 간주됩니다. 따라서 클래스를 open으로 선언하여 상속이 가능하도록 만들어야 합니다.
+### Before
+```kotlin
+class GenerateDependencyToUMLTask : DefaultTask()
+```
+### After
+GenerateDependencyToUMLTask 클래스를 open으로 수정
+```kotlin
+open class GenerateDependencyToUMLTask : DefaultTask() {
+```
+
+## Test Fail #2
