@@ -53,6 +53,7 @@ class GenerateDependencyToUMLTaskTest {
 }
 ```
 
+---
 ## Test Fail #1
 - org.gradle.internal.instantiation.ClassGenerationException: Class GenerateDependencyToUMLTask is final.
   - 설명 : Gradle이 GenerateDependencyToUMLTask 클래스를 인스턴스화하려고 할 때 발생하는 문제입니다. 이 오류의 원인은 다음과 같습니다:
@@ -85,6 +86,7 @@ open class GenerateDependencyToUMLTask : DefaultTask() {
     - final 클래스는 상속할 수 없으므로, Gradle이 인스턴스를 생성할 수 없습니다.
     - 클래스를 open으로 선언하여 상속이 가능하도록 수정하면 이 오류를 해결할 수 있습니다.
 
+---
 ## Test Fail #2
 - java.io.FileNotFoundException 오류
 ```
