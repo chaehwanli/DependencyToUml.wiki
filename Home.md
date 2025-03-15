@@ -28,6 +28,7 @@ Welcome to the DependencyToUml wiki!
 - [commit to add license](https://github.com/chaehwanli/DependencyToUml/commit/50e6f00fad1bdccc45f64044e4d30d27985b9339)
 - [gradle TestKit guide](https://chaehwanli.wordpress.com/2025/03/03/gradle-testkit%ec%9d%84-%ed%99%9c%ec%9a%a9%ed%95%9c-gradle-%ed%94%8c%eb%9f%ac%ea%b7%b8%ec%9d%b8-%ed%85%8c%ec%8a%a4%ed%8a%b8-%ea%b0%80%ec%9d%b4%eb%93%9c/)
 - [commits plugin and task](20250303_commits_plugin_and_task)
+- [plugin is approved](https://github.com/chaehwanli/DependencyToUml/issues/7)
 
 ## TDD
 - [DependencyType 결정 로직 추가](20250301_DependencyType_decision_logic)
