@@ -28,9 +28,9 @@ Gradle 의존성을 분석하여 StarUML 다이어그램을 생성하는 프로�
 - [x] 의존성 관계 표현
 - [x] 테스트 및 검증
 ## 🏃‍♂️ 3단계: [Gradle 플러그인 개발](https://github.com/chaehwanli/DependencyToUml/wiki/20250301_plugin_development)
-- [ ] Gradle 태스크 구현
+- [x] Gradle 태스크 구현
 - [ ] 플러그인 설정 옵션 추가
-- [ ] 출력 파일 경로
+- [x] 출력 파일 경로
 - [ ] 다이어그램 스타일 설정
 - [ ] 의존성 필터링 옵션
 ## 4단계: 기능 개선 및 최적화
@@ -42,8 +42,8 @@ Gradle 의존성을 분석하여 StarUML 다이어그램을 생성하는 프로�
 - [ ] 의존성 그룹화
 - [ ] 커스텀 스타일링
 ## 5단계: 문서화 및 배포
-- [ ] README 작성
-- [ ] 사용 예제 추가
-- [ ] Gradle Plugin Portal 배포
+- [x] README 작성
+- [x] 사용 예제 추가
+- [x] Gradle Plugin Portal 배포
 - [ ] 버전 관리 전략 수립
 
