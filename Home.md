@@ -30,6 +30,7 @@ Welcome to the DependencyToUml wiki!
 - [commits plugin and task](20250303_commits_plugin_and_task)
 - [plugin is rejected](https://github.com/chaehwanli/DependencyToUml/issues/2)
 - [plugin is approved](https://github.com/chaehwanli/DependencyToUml/issues/7)
+- [Git Error - ](20250316_git_error_gpgkey)
 
 ## TDD
 - [DependencyType 결정 로직 추가](20250301_DependencyType_decision_logic)
