@@ -30,3 +30,4 @@ gpg key를 요청하는 설정 없음.
 
 # GPG setup guide
 [gpg setup guide](https://www.jetbrains.com/help/idea/2024.2/set-up-GPG-commit-signing.html?Set_up_GPG_commit_signing&keymap=Windows#set-up-gpg-keys)
+gpg4win 설치하긴 했지만 문제 발생 안함. (03/16)
