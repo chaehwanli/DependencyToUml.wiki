@@ -28,6 +28,45 @@ gpg key를 요청하는 설정 없음.
 
 💡 현재 환경을 확인하고, 필요에 따라 GPG 서명 기능을 설정하거나 비활성화하면 문제를 해결할 수 있습니다. 🚀
 
+# git config
+``` bash
+chaeh@DESKTOP-SHVOE9L MINGW64 ~
+$ git config --list
+diff.astextplain.textconv=astextplain
+filter.lfs.clean=git-lfs clean -- %f
+filter.lfs.smudge=git-lfs smudge -- %f
+filter.lfs.process=git-lfs filter-process
+filter.lfs.required=true
+http.sslbackend=openssl
+http.sslcainfo=C:/Program Files/Git/mingw64/ssl/certs/ca-bundle.crt
+core.autocrlf=true
+core.fscache=true
+core.symlinks=false
+pull.rebase=false
+credential.helper=manager-core
+credential.https://dev.azure.com.usehttppath=true
+init.defaultbranch=master
+core.editor="C:\Users\chaeh\AppData\Local\Programs\Microsoft VS Code\Code.exe" --wait
+filter.lfs.required=true
+filter.lfs.clean=git-lfs clean -- %f
+filter.lfs.smudge=git-lfs smudge -- %f
+filter.lfs.process=git-lfs filter-process
+user.name=chaehwanli
+user.email=chaehwan.li@gmail.com
+credential.helper=store
+
+chaeh@DESKTOP-SHVOE9L MINGW64 ~
+$ git config --global --list
+core.editor="C:\Users\chaeh\AppData\Local\Programs\Microsoft VS Code\Code.exe" --wait
+filter.lfs.required=true
+filter.lfs.clean=git-lfs clean -- %f
+filter.lfs.smudge=git-lfs smudge -- %f
+filter.lfs.process=git-lfs filter-process
+user.name=chaehwanli
+user.email=chaehwan.li@gmail.com
+credential.helper=store
+```
+
 # GPG setup guide
 [gpg setup guide](https://www.jetbrains.com/help/idea/2024.2/set-up-GPG-commit-signing.html?Set_up_GPG_commit_signing&keymap=Windows#set-up-gpg-keys)
 gpg4win 설치하긴 했지만 문제 발생 안함. (03/16)
