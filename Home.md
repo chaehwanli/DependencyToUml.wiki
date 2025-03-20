@@ -42,3 +42,5 @@ Welcome to the DependencyToUml wiki!
 - [gradle testkit](20250303_gradle_testkit)
 - [unittest for gradle plugin with testkit](20250303_unittest_for_gradle_plugin_with_testkit)
 - [deprecated buildDir](20250303_deprecated_buildDir)
+- [issues](https://github.com/chaehwanli/DependencyToUml/issues)
+- [closed issues](https://github.com/chaehwanli/DependencyToUml/issues?q=is%3Aissue%20state%3Aclosed)
