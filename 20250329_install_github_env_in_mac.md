@@ -9,3 +9,11 @@
 ## 2. clone [https://github.com/chaehwanli/DependencyToUml.git](https://github.com/chaehwanli/DependencyToUml.git)
 
 ## 3. mac에서 github 개발 환경 설정 방법 알려줘
+
+- 1. install homebrew
+``` bash
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+<img width="950" alt="image" src="https://github.com/user-attachments/assets/8c2ba269-7642-4394-a94b-726cd2b01980" />
+
+
