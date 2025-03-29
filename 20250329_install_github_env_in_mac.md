@@ -108,3 +108,35 @@ OS:            Mac OS X 13.2 aarch64
 gradle: /opt/homebrew/bin/gradle
 ```
 
+5. install jdk
+``` bash
+brew install openjdk
+==> Downloading https://formulae.brew.sh/api/cask.jws.json
+Warning: openjdk 23.0.2 is already installed and up-to-date.
+To reinstall 23.0.2, run:
+  brew reinstall openjdk
+```
+
+``` bash
+brew install openjdk
+==> Downloading https://formulae.brew.sh/api/cask.jws.json
+Warning: openjdk 23.0.2 is already installed and up-to-date.
+To reinstall 23.0.2, run:
+  brew reinstall openjdk
+```
+Java가 설치되어 있지만 PATH에 설정되어 있지 않은 것 같습니다. OpenJDK의 설치 위치를 확인해보겠습니다.
+``` bash
+/opt/homebrew/opt/openjdk/bin/java -
+-version
+openjdk 23.0.2 2025-01-21
+OpenJDK Runtime Environment Homebrew (build 23.0.2)
+OpenJDK 64-Bit Server VM Homebrew (build 23.0.2, mixed mode, sharing)
+```
+Java가 설치되어 있지만 PATH에 설정되어 있지 않아서 발생하는 문제입니다. Java를 PATH에 추가하기 위해 다음 명령어를 실행해보겠습니다:
+``` bash
+> echo 'export PATH="/opt/homebrew/opt/openjdk/bin:$PATH"' >> ~/.zshrc && source ~/.zshrc
+> java --version
+openjdk 23.0.2 2025-01-21
+OpenJDK Runtime Environment Homebrew (build 23.0.2)
+OpenJDK 64-Bit Server VM Homebrew (build 23.0.2, mixed mode, sharing)
+```
