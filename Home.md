@@ -31,6 +31,7 @@ Welcome to the DependencyToUml wiki!
 - [plugin is rejected](https://github.com/chaehwanli/DependencyToUml/issues/2)
 - [plugin is approved](https://github.com/chaehwanli/DependencyToUml/issues/7)
 - [Git Error - ](20250316_git_error_gpgkey)
+- [install github env in Mac](20250329_install_github_env_in_mac)
 
 ## TDD
 - [DependencyType 결정 로직 추가](20250301_DependencyType_decision_logic)
