@@ -37,6 +37,7 @@ git version 2.39.2 (Apple Git-143)
 git config --global user.name "당신의 이름"
 git config --global user.email "당신의 이메일"
 ```
+<img width="539" alt="image" src="https://github.com/user-attachments/assets/1f3a54a1-ee19-424c-abb4-6b854d3eef6d" />
 
 2.3 Account github
 
@@ -49,4 +50,27 @@ ssh-keygen -t ed25519 -C "당신의 이메일"
 ``` bash
 cat ~/.ssh/id_ed25519.pub
 ```
+<img width="777" alt="image" src="https://github.com/user-attachments/assets/40a40ee6-9d76-48fb-ad17-93ce2a2fa985" />
+
 copy printed text to SSH Key section
+
+3. install gh
+``` bash
+> brew install gh
+==> Downloading https://formulae.brew.sh/api/formula.jws.json
+==> Downloading https://formulae.brew.sh/api/cask.jws.json
+==> Downloading https://ghcr.io/v2/homebrew/core/gh/manifests/2.69.0
+################################################################################################################################ 100.0%
+==> Fetching gh
+==> Downloading https://ghcr.io/v2/homebrew/core/gh/blobs/sha256:f7b1fb2a0267f7a2fb91c4f5089484e9131b9ac11dd168cb752d59727953f493
+################################################################################################################################ 100.0%
+==> Pouring gh--2.69.0.arm64_ventura.bottle.tar.gz
+==> Caveats
+zsh completions have been installed to:
+  /opt/homebrew/share/zsh/site-functions
+==> Summary
+🍺  /opt/homebrew/Cellar/gh/2.69.0: 212 files, 42.8MB
+==> Running `brew cleanup gh`...
+Disable this behaviour by setting HOMEBREW_NO_INSTALL_CLEANUP.
+Hide these hints with HOMEBREW_NO_ENV_HINTS (see `man brew`).
+```
