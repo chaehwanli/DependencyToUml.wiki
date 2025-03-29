@@ -21,3 +21,6 @@
 brew install git
 ```
 <img width="713" alt="image" src="https://github.com/user-attachments/assets/8838cd62-7905-4c3d-b8f6-d0c688efe810" />
+
+<img width="727" alt="image" src="https://github.com/user-attachments/assets/0d58da29-c68a-4264-88f4-9c6a1a2cb7c7" />
+
