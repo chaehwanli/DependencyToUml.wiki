@@ -68,3 +68,4 @@ JDK 21의 실제 설치 경로는 /opt/homebrew/Cellar/openjdk@21/21.0.6
 > echo $PATH
 opt/homebrew/opt/openjdk@21/bin:/opt/homebrew/opt/openjdk/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/Library/Frameworks/Python.framework/Versions/3.12/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/Library/Frameworks/Python.framework/Versions/3.12/bin
 
+```
