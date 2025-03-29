@@ -24,3 +24,4 @@ brew install git
 
 <img width="727" alt="image" src="https://github.com/user-attachments/assets/0d58da29-c68a-4264-88f4-9c6a1a2cb7c7" />
 
+<img width="949" alt="image" src="https://github.com/user-attachments/assets/bf48b649-62cf-41b0-8cb0-8388aa0d67a8" />
