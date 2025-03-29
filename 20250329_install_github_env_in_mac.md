@@ -25,3 +25,28 @@ brew install git
 <img width="727" alt="image" src="https://github.com/user-attachments/assets/0d58da29-c68a-4264-88f4-9c6a1a2cb7c7" />
 
 <img width="949" alt="image" src="https://github.com/user-attachments/assets/bf48b649-62cf-41b0-8cb0-8388aa0d67a8" />
+
+2.1 check version of git
+``` bash
+> git --version
+git version 2.39.2 (Apple Git-143)
+```
+
+2.2 Configure git
+``` bash
+git config --global user.name "당신의 이름"
+git config --global user.email "당신의 이메일"
+```
+
+2.3 Account github
+
+- make account (if you have not)
+- generate SSH Key
+``` bash
+ssh-keygen -t ed25519 -C "당신의 이메일"
+```
+- register generated key
+``` bash
+cat ~/.ssh/id_ed25519.pub
+```
+copy printed text to SSH Key section
