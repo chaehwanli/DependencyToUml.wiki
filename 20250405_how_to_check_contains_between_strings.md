@@ -1,4 +1,5 @@
 ## targetName 의 내용이 sourceName의 내용에 포함된건지 확인하는 코드
+## Code to check if the content of targetName is included in the content of sourceName
 
 example)
 - sourceName = "abc.def.ghi"
