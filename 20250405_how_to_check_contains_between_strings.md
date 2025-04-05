@@ -32,22 +32,23 @@ dependencies.forEach { dep ->
 ```
 
 ## Explain
-1 try to seperate with "." both sourceName and targetName
+1. try to seperate with "." both sourceName and targetName
 ``` kotlin
    val sourceParts = sourceName.split(".")  // ["abc", "def", "ghi"]
    val targetParts = targetName.split(".")  // ["abc", "def"]
 ```
 
-2 Use the zip function to pair elements of two lists:
+2. Use the zip function to pair elements of two lists:
 ``` kotlin
    // zip 결과: [("abc", "abc"), ("def", "def")]
 ```
 
-3 Use the all function to check if all pairs are equal.
+3. Use the all function to check if all pairs are equal.
 ``` kotlin
    val isContained = targetParts.zip(sourceParts).all { (target, source) -> target == source }
 ```
 
+4. test 
 ``` kotlin
 // example 1
 sourceName = "abc.def.ghi"
