@@ -133,3 +133,65 @@ java {
 ✔ Gradle 8.x에서는 **의존성 메타데이터 Configuration** (`implementationDependenciesMetadata`) 추가  
 
 ---
+
+Gradle의 Configuration 설정에 대해 정리해드리겠습니다:
+
+### canBeResolved=false (선언용 Configuration)
+1. **api**
+   - 의존성을 선언하는 용도
+   - 컴파일 및 런타임에 필요한 의존성 전파
+   - 예: `api("com.example:library:1.0")`
+
+2. **implementation**
+   - 의존성을 선언하는 용도
+   - 컴파일 시에만 필요한 의존성
+   - 예: `implementation("com.example:library:1.0")`
+
+3. **compileOnly**
+   - 컴파일 시에만 필요한 의존성 선언
+   - 런타임에는 포함되지 않음
+   - 예: `compileOnly("com.example:library:1.0")`
+
+4. **runtimeOnly**
+   - 런타임에만 필요한 의존성 선언
+   - 예: `runtimeOnly("com.example:library:1.0")`
+
+### canBeResolved=true (해결용 Configuration)
+1. **compileClasspath**
+   - 컴파일 시 필요한 모든 의존성을 해결
+   - 예: `configurations.compileClasspath`
+
+2. **runtimeClasspath**
+   - 런타임 시 필요한 모든 의존성을 해결
+   - 예: `configurations.runtimeClasspath`
+
+3. **testCompileClasspath**
+   - 테스트 컴파일 시 필요한 의존성을 해결
+   - 예: `configurations.testCompileClasspath`
+
+4. **testRuntimeClasspath**
+   - 테스트 런타임 시 필요한 의존성을 해결
+   - 예: `configurations.testRuntimeClasspath`
+
+### 사용 예시
+```kotlin
+// 선언용 Configuration
+dependencies {
+    api("com.example:library:1.0")        // 선언만 가능
+    implementation("com.example:lib:1.0") // 선언만 가능
+}
+
+// 해결용 Configuration
+tasks.register("printDependencies") {
+    doLast {
+        configurations.runtimeClasspath.forEach { println(it) }  // 해결 가능
+    }
+}
+```
+
+### 주의사항
+1. `canBeResolved=false`인 Configuration은 의존성을 선언하는 용도로만 사용
+2. `canBeResolved=true`인 Configuration은 의존성을 해결하는 용도로 사용
+3. 잘못된 Configuration 사용 시 위와 같은 에러 발생 가능
+
+이러한 설정들은 Gradle의 의존성 관리 시스템에서 중요한 역할을 하며, 올바른 Configuration을 선택하는 것이 빌드 성능과 정확성에 영향을 미칩니다.
