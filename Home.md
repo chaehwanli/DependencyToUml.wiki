@@ -32,6 +32,7 @@ Welcome to the DependencyToUml wiki!
 - [plugin is approved](https://github.com/chaehwanli/DependencyToUml/issues/7)
 - [Git Error - ](20250316_git_error_gpgkey)
 - [how to check contains between strings](20250405_how_to_check_contains_between_strings)
+- [how to using llm service for plugin UX](https://chaehwanli.wordpress.com/2025/04/13/android-studio-plugin-ux-design%ec%97%90-llm-service-%ec%9d%b4%ec%9a%a9%ed%95%98%ea%b8%b0/)
 
 ## For Mac
 - [install github env in Mac](20250329_install_github_env_in_mac)
